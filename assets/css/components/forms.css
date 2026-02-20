@@ -1,0 +1,53 @@
+/* Forms (Dark Theme) */
+.form{ padding:14px; }
+.form-grid{ display:grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap:12px; }
+
+.f-field{ display:flex; flex-direction:column; gap:7px; }
+.f-label{
+  font-size:12px;
+  font-weight:800;
+  color: rgba(var(--white-rgb), .72);
+}
+
+.f-input, .f-select, .f-textarea{
+  width:100%;
+  border: 1px solid rgba(var(--white-rgb), .14);
+  border-radius: 12px;
+  padding: 11px 12px;
+  background: rgba(var(--base-dark-rgb), .34);
+  color: rgba(var(--white-rgb), .92);
+  outline:none;
+  transition: box-shadow .12s ease, border-color .12s ease, background .12s ease;
+}
+
+.f-input::placeholder, .f-textarea::placeholder{
+  color: rgba(var(--white-rgb), .55);
+}
+
+.f-select option{
+  background: var(--base-dark);
+  color: rgba(var(--white-rgb), .92);
+}
+
+.f-textarea{ min-height:110px; resize:vertical; }
+
+.f-input:focus, .f-select:focus, .f-textarea:focus{
+  border-color: rgba(var(--pop-purple-rgb), .45);
+  box-shadow: var(--focus);
+  background: rgba(var(--base-dark-rgb), .46);
+}
+
+.f-hint{ font-size:12px; color: rgba(var(--white-rgb), .65); }
+
+.f-actions{ display:flex; gap:10px; justify-content:flex-end; padding-top:12px; }
+
+.f-check{ display:flex; align-items:center; gap:8px; font-size:13px; color: rgba(var(--white-rgb), .70); }
+.f-check input{ width:16px; height:16px; accent-color: var(--pop-green); }
+
+@media (max-width: 1100px){
+  .form-grid{ grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+@media (max-width: 650px){
+  .form-grid{ grid-template-columns: 1fr; }
+  .f-actions{ flex-direction:column; }
+}

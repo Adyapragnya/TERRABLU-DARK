@@ -1,0 +1,54 @@
+/* Chips / Badges (Dark Theme) */
+.chip{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  border: 1px solid transparent;
+}
+
+.chip-blue{
+  background: rgba(var(--pop-purple-rgb), .12);
+  color: rgba(var(--white-rgb), .92);
+  border-color: rgba(var(--pop-purple-rgb), .22);
+}
+.chip-orange{
+  background: rgba(var(--pop-green-rgb), .12);
+  color: rgba(var(--white-rgb), .92);
+  border-color: rgba(var(--pop-green-rgb), .22);
+}
+.chip-ghost{
+  background: rgba(var(--white-rgb), .06);
+  color: rgba(var(--white-rgb), .74);
+  border-color: rgba(var(--white-rgb), .10);
+}
+
+.status{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  font-size: 12px;
+  font-weight: 900;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid;
+}
+
+.status.ok{
+  background: rgba(var(--pop-green-rgb), .12);
+  color: rgba(var(--white-rgb), .92);
+  border-color: rgba(var(--pop-green-rgb), .26);
+}
+.status.warn{
+  background: rgba(245,158,11,.12);
+  color: rgba(var(--white-rgb), .92);
+  border-color: rgba(245,158,11,.26);
+}
+.status.bad{
+  background: rgba(234,67,53,.12);
+  color: rgba(var(--white-rgb), .92);
+  border-color: rgba(234,67,53,.26);
+}

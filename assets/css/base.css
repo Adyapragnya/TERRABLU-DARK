@@ -1,0 +1,114 @@
+/* TerraBlue — Base Tokens + Reset (Dark Theme)
+   Based on Brand Design System:
+   Pop Green #00E39F | Pop Purple #5639FF
+   Base Dark #0F112A | Base Purple #201E43 | Main #333060
+*/
+:root{
+  /* --- Brand Colors (Design System) --- */
+  --pop-green:#00E39F;
+  --pop-purple:#5639FF;
+  --main-color:#333060;
+
+  --base-dark:#0F112A;
+  --base-purple:#201E43;
+
+  --white:#FFFFFF;
+  --off-pop-green:#B6FFE9;
+  --off-grey:#6F7071;
+  --soft-gray:#BCBDBF;
+  --base-red:#EA4335;
+
+  /* RGB helpers (for rgba()) */
+  --pop-green-rgb: 0, 227, 159;
+  --pop-purple-rgb: 86, 57, 255;
+  --base-dark-rgb: 15, 17, 42;
+  --base-purple-rgb: 32, 30, 67;
+  --white-rgb: 255, 255, 255;
+
+  /* Legacy aliases (keep existing class names working) */
+  --tb-blue: var(--pop-purple);
+  --tb-orange: var(--pop-green);
+
+  /* --- Theme surfaces --- */
+  --bg: var(--base-dark);
+  --panel: rgba(var(--base-purple-rgb), .92);
+  --panel-2: rgba(var(--base-purple-rgb), .72);
+
+  --text: rgba(var(--white-rgb), .94);
+  --muted: rgba(var(--white-rgb), .70);
+  --line: rgba(var(--white-rgb), .12);
+  --line-2: rgba(var(--white-rgb), .08);
+
+  /* --- Shadows / radii --- */
+  --shadow: 0 18px 60px rgba(0,0,0,.40);
+  --shadow-soft: 0 12px 36px rgba(0,0,0,.28);
+  --radius: 14px;
+  --radius-lg: 18px;
+
+  /* --- Typography --- */
+  --font: "Poppins", ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  --font-alt: "Maven Pro", ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+  --font-deco: "Rubik Doodle Shadow", system-ui, sans-serif;
+
+  --h1: 48px;
+  --h2: 36px;
+  --h3: 28px;
+
+  --focus: 0 0 0 4px rgba(var(--pop-purple-rgb), .28);
+
+  --sidebar-w: 272px;
+  --sidebar-collapsed-w: 84px;
+  --header-h: 64px;
+
+  /* Content sizing (fluid but controlled) */
+  --content-max: 1760px;
+  --content-pad: clamp(14px, 1.35vw, 24px);
+}
+
+*{ box-sizing:border-box; }
+html,body{ height:100%; }
+body{
+  margin:0;
+  font-family:var(--font);
+  color:var(--text);
+  background:
+    radial-gradient(1200px 700px at 18% -10%, rgba(var(--pop-purple-rgb), .22), transparent 60%),
+    radial-gradient(900px 520px at 92% 18%, rgba(var(--pop-green-rgb), .14), transparent 55%),
+    radial-gradient(800px 460px at 70% 108%, rgba(var(--pop-purple-rgb), .14), transparent 55%),
+    var(--bg);
+  overflow-x:hidden;
+}
+
+a{ color:inherit; text-decoration:none; }
+img{ max-width:100%; display:block; }
+button,input,select,textarea{ font-family:inherit; }
+
+::selection{ background: rgba(var(--pop-green-rgb), .22); }
+
+/* Utilities */
+.u-muted{ color:var(--muted); }
+.u-right{ margin-left:auto; }
+.u-gap-8{ gap:8px; }
+.u-gap-10{ gap:10px; }
+.u-gap-12{ gap:12px; }
+.u-hide{ display:none !important; }
+
+/* Scrollbar (dark + subtle) */
+*::-webkit-scrollbar{ width:10px; height:10px; }
+*::-webkit-scrollbar-thumb{
+  background: rgba(var(--white-rgb), .18);
+  border-radius:12px;
+  border:3px solid transparent;
+  background-clip:content-box;
+}
+*::-webkit-scrollbar-thumb:hover{ background: rgba(var(--white-rgb), .28); background-clip:content-box; }
+*::-webkit-scrollbar-track{ background: transparent; }
+
+/* Focus */
+:focus{ outline:none; }
+:focus-visible{ box-shadow: var(--focus); border-radius:10px; }
+
+/* Reduce motion */
+@media (prefers-reduced-motion: reduce){
+  *{ animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
+}

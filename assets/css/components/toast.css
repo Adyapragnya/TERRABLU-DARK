@@ -1,0 +1,21 @@
+/* Toast (Dark Theme) */
+.toast-host{
+  position:fixed;
+  right:16px;
+  bottom:16px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  z-index:120;
+}
+.toast{
+  width:min(360px, 92vw);
+  background: rgba(var(--base-purple-rgb), .92);
+  color: rgba(var(--white-rgb), .92);
+  border: 1px solid rgba(var(--white-rgb), .12);
+  border-radius: 16px;
+  padding: 12px;
+  box-shadow: 0 18px 40px rgba(0,0,0,.40);
+}
+.toast .t{ font-weight: 1000; }
+.toast .s{ margin-top:4px; font-size:13px; color: rgba(var(--white-rgb), .78); }

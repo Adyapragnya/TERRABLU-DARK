@@ -1,0 +1,84 @@
+/* Modals + Dropdowns (Dark Theme) */
+.modal-backdrop{
+  position:fixed;
+  inset:0;
+  background: rgba(0,0,0,.60);
+  display:none;
+  z-index:50;
+}
+.modal-backdrop.show{ display:block; }
+
+.modal{
+  position:fixed;
+  inset:0;
+  display:none;
+  z-index:60;
+  align-items:center;
+  justify-content:center;
+  padding:18px;
+}
+.modal.show{ display:flex; }
+
+.modal-card{
+  width: min(720px, 96vw);
+  background: rgba(var(--base-purple-rgb), .86);
+  border: 1px solid rgba(var(--white-rgb), .12);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  overflow:hidden;
+}
+
+.modal-head{
+  padding: 14px 14px 10px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  border-bottom: 1px solid rgba(var(--white-rgb), .10);
+  background: rgba(var(--base-dark-rgb), .20);
+}
+.modal-title{ font-weight: 1000; color: rgba(var(--white-rgb), .95); }
+.modal-body{ padding: 14px; color: rgba(var(--white-rgb), .90); }
+
+.modal-foot{
+  padding: 12px 14px;
+  display:flex;
+  gap:10px;
+  justify-content:flex-end;
+  border-top: 1px solid rgba(var(--white-rgb), .10);
+  background: rgba(var(--base-dark-rgb), .22);
+}
+
+/* Dropdowns */
+.dropdown{ position:relative; }
+
+.dropdown-panel{
+  position:absolute;
+  right:0;
+  top: calc(100% + 10px);
+  width: 320px;
+  background: rgba(var(--base-purple-rgb), .92);
+  border: 1px solid rgba(var(--white-rgb), .12);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  overflow:hidden;
+  display:none;
+  z-index:80;
+}
+.dropdown-panel.show{ display:block; }
+
+.dropdown-panel .dp-head{
+  padding: 12px 12px 10px;
+  font-weight: 900;
+  border-bottom: 1px solid rgba(var(--white-rgb), .10);
+  background: rgba(var(--base-dark-rgb), .24);
+  color: rgba(var(--white-rgb), .92);
+}
+
+.dropdown-panel .dp-item{
+  padding: 12px;
+  border-bottom: 1px solid rgba(var(--white-rgb), .10);
+}
+.dropdown-panel .dp-item:last-child{ border-bottom:0; }
+
+.dp-item .t{ font-weight: 900; font-size: 13px; color: rgba(var(--white-rgb), .94); }
+.dp-item .s{ font-size: 12px; color: rgba(var(--white-rgb), .70); margin-top: 4px; }

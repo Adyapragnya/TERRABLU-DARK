@@ -1,0 +1,31 @@
+/* Stepper (Dark Theme) */
+.stepper{ display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+.step{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(var(--white-rgb), .12);
+  background: rgba(var(--base-purple-rgb), .62);
+}
+.step .num{
+  width:26px;
+  height:26px;
+  border-radius:999px;
+  display:grid;
+  place-items:center;
+  font-weight:1000;
+  background: rgba(var(--pop-purple-rgb), .16);
+  color: rgba(var(--white-rgb), .92);
+  border: 1px solid rgba(var(--pop-purple-rgb), .26);
+}
+.step .label{ font-weight:900; font-size:13px; color: rgba(var(--white-rgb), .92); }
+.step.active{
+  border-color: rgba(var(--pop-green-rgb), .40);
+  box-shadow: 0 0 0 4px rgba(var(--pop-green-rgb), .12);
+}
+.step.active .num{
+  background: rgba(var(--pop-green-rgb), .18);
+  border-color: rgba(var(--pop-green-rgb), .30);
+}

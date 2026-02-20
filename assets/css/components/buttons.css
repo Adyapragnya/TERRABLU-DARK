@@ -1,0 +1,103 @@
+/* Buttons (Dark Theme) */
+.btn{
+  border:1px solid transparent;
+  background:transparent;
+  color: inherit;
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: transform .12s ease, background .12s ease, border-color .12s ease, box-shadow .12s ease, filter .12s ease;
+  user-select: none;
+}
+.btn:active{ transform: translateY(1px); }
+
+.btn-icon{
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+}
+
+/* Primary CTA */
+.btn-primary{
+  background: linear-gradient(135deg, rgba(var(--pop-green-rgb), 1) 0%, rgba(var(--pop-green-rgb), .72) 100%);
+  color: rgba(var(--base-dark-rgb), 1);
+  border-color: rgba(var(--pop-green-rgb), .35);
+  box-shadow: 0 14px 30px rgba(var(--pop-green-rgb), .18);
+}
+.btn-primary:hover{
+  filter: brightness(1.04);
+  box-shadow: 0 18px 44px rgba(var(--pop-green-rgb), .22);
+}
+
+/* Secondary accent */
+.btn-secondary{
+  background: linear-gradient(135deg, rgba(var(--pop-purple-rgb), 1) 0%, rgba(var(--pop-purple-rgb), .70) 100%);
+  color: rgba(var(--white-rgb), .96);
+  border-color: rgba(var(--pop-purple-rgb), .35);
+  box-shadow: 0 14px 30px rgba(var(--pop-purple-rgb), .18);
+}
+.btn-secondary:hover{
+  filter: brightness(1.04);
+  box-shadow: 0 18px 44px rgba(var(--pop-purple-rgb), .22);
+}
+
+/* Header icon style */
+.btn-blue{
+  background: rgba(var(--base-dark-rgb), .35);
+  border-color: rgba(var(--white-rgb), .12);
+  color: rgba(var(--white-rgb), .92);
+}
+.btn-blue:hover{
+  background: rgba(var(--base-dark-rgb), .55);
+  border-color: rgba(var(--white-rgb), .18);
+}
+
+/* Soft ghost */
+.btn-ghost{
+  background: rgba(var(--base-dark-rgb), .25);
+  border-color: rgba(var(--white-rgb), .10);
+  color: rgba(var(--white-rgb), .92);
+}
+.btn-ghost:hover{
+  background: rgba(var(--base-dark-rgb), .40);
+  border-color: rgba(var(--white-rgb), .16);
+}
+
+/* Outline */
+.btn-outline{
+  background: transparent;
+  border-color: rgba(var(--white-rgb), .16);
+  color: rgba(var(--white-rgb), .92);
+}
+.btn-outline:hover{
+  background: rgba(var(--white-rgb), .06);
+  border-color: rgba(var(--white-rgb), .20);
+}
+
+.btn-danger{
+  background: rgba(234, 67, 53, .92);
+  border-color: rgba(234, 67, 53, .40);
+  color: rgba(var(--white-rgb), .96);
+}
+.btn-danger:hover{ filter: brightness(1.04); }
+
+.btn-block{ width:100%; justify-content:center; }
+
+/* small keyboard hint */
+.kbd{
+  font-size: 12px;
+  font-weight: 800;
+  padding: 4px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(var(--white-rgb), .14);
+  background: rgba(var(--base-dark-rgb), .32);
+  color: rgba(var(--white-rgb), .82);
+}
